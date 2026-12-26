@@ -1,0 +1,56 @@
+{
+  "ingredients": [
+    {
+      "name": "eggs",
+      "quantity": 8,
+      "unit": "count"
+    },
+    {
+      "name": "crushed tomatoes",
+      "quantity": 800,
+      "unit": "g"
+    },
+    {
+      "name": "onion",
+      "quantity": 1,
+      "unit": "count"
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 2,
+      "unit": "count"
+    },
+    {
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 3,
+      "unit": "count"
+    },
+    {
+      "name": "ground cumin",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "paprika",
+      "quantity": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "feta cheese",
+      "quantity": 100,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "tsp"
+    }
+  ],
+  "servings": 4,
+  "title": "Shakshuka"
+}

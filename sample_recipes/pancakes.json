@@ -1,0 +1,41 @@
+{
+  "ingredients": [
+    {
+      "name": "flour",
+      "quantity": 250,
+      "unit": "g"
+    },
+    {
+      "name": "buttermilk",
+      "quantity": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "eggs",
+      "quantity": 2,
+      "unit": "count"
+    },
+    {
+      "name": "sugar",
+      "quantity": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "baking powder",
+      "quantity": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "butter",
+      "quantity": 50,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "quantity": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "servings": 4,
+  "title": "Buttermilk Pancakes"
+}
